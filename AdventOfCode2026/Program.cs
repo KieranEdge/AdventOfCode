@@ -10,6 +10,7 @@ if (args.Length == 0 || !int.TryParse(args[0], out int dayNumber))
 IDay day = dayNumber switch
 {
     1 => new Day1(),
+    2 => new Day2(),
     _ => throw new ArgumentException($"Day {dayNumber} has not been implemented.")
 };
 
